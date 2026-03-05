@@ -1,0 +1,22 @@
+ul > li {
+    width: 90%;
+    height: 50px;
+    margin-top: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(75, 85, 99);
+    padding: 4px;
+    border-radius: 5px;
+}
+
+ul > li > button {
+    border-radius: 8%;
+    background-color: rgb(215, 54, 22);
+    width: 25%;
+    height: 70%;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+}
