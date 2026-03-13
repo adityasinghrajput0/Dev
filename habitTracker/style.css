@@ -1,0 +1,20 @@
+.hidden {
+    display: none;
+}
+
+.star-bg {
+  background: #020617;
+
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, rgba(255,255,255,0.95), transparent),
+    radial-gradient(1px 1px at 90px 80px, rgba(255,255,255,0.8), transparent),
+    radial-gradient(1px 1px at 150px 40px, rgba(255,255,255,0.9), transparent),
+    radial-gradient(1px 1px at 220px 120px, rgba(255,255,255,0.85), transparent),
+    radial-gradient(1px 1px at 300px 200px, rgba(255,255,255,0.9), transparent),
+    radial-gradient(1px 1px at 50px 150px, rgba(255,255,255,0.8), transparent),
+    radial-gradient(1px 1px at 170px 220px, rgba(255,255,255,0.95), transparent),
+    radial-gradient(1px 1px at 250px 60px, rgba(255,255,255,0.85), transparent);
+
+  background-size: 350px 350px;
+}
+

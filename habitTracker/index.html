@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="font-['Poppins'] min-h-screen w-screen flex justify-center items-center star-bg">
+    <div
+        class="container w-[300px] min-h-[300px] bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-xl border border-white/20 rounded-xl p-6 flex flex-col text-center">
+        <div class="habit flex flex-col items-center">
+            <input type="text" name="" id="habitIn" placeholder="Enter habit to add"
+                class="bg-amber-50 text-gray-900 p-1.5 rounded-md text-gray-950 focus:outline-none">
+            <button id="add-btn" class="bg-purple-600 text-white mt-4 p-1 rounded-md px-2 hover:cursor-pointer">Add</button>
+        </div>
+        <div id ="tracker" class="flex flex-col items-center"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
